@@ -1,0 +1,415 @@
+family,setting,metric,comparator,n,mean_gap_pp,min_gap_pp,max_gap_pp,proposed_better,ties,comparator_better
+control,default,risk_reduction_percent,Static initial DeltaER/Cost,6,0.18790839318166844,0.1444234659404966,0.2562385706993684,6,0,0
+control,default,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.34632115525449336,0.26954446696009704,0.44718237902661073,6,0,0
+control,default,risk_reduction_percent,Business Criticality First,6,8.108059229232921,7.969855136617255,8.187173040295946,6,0,0
+control,default,risk_reduction_percent,Direct Risk First,6,8.195986457201155,8.029852001145873,8.276651361751728,6,0,0
+control,default,risk_reduction_percent,HNDL Risk First,6,8.20600952282268,8.059803067701623,8.303238061249994,6,0,0
+control,default,risk_reduction_percent,QARS equal,6,8.231275301313124,8.098608763416337,8.302403245721147,6,0,0
+control,default,risk_reduction_percent,QARS finance,6,8.221852485846332,8.08519014072801,8.316342100354976,6,0,0
+control,default,risk_reduction_percent,Weighted incoming degree,6,8.059954080472151,7.77289724780549,8.223428244654862,6,0,0
+control,default,risk_reduction_percent,Random,6,7.922893232391559,7.432532409522158,8.524406152469748,6,0,0
+control,default,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18790839318166844,0.1444234659404966,0.2562385706993684,6,0,0
+control,default,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.34632115525449336,0.26954446696009704,0.44718237902661073,6,0,0
+control,default,fixed_default_er_reduction_percent,Business Criticality First,6,8.108059229232921,7.969855136617255,8.187173040295946,6,0,0
+control,default,fixed_default_er_reduction_percent,Direct Risk First,6,8.195986457201155,8.029852001145873,8.276651361751728,6,0,0
+control,default,fixed_default_er_reduction_percent,HNDL Risk First,6,8.20600952282268,8.059803067701623,8.303238061249994,6,0,0
+control,default,fixed_default_er_reduction_percent,QARS equal,6,8.231275301313124,8.098608763416337,8.302403245721147,6,0,0
+control,default,fixed_default_er_reduction_percent,QARS finance,6,8.221852485846332,8.08519014072801,8.316342100354976,6,0,0
+control,default,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059954080472151,7.77289724780549,8.223428244654862,6,0,0
+control,default,fixed_default_er_reduction_percent,Random,6,7.922893232391559,7.432532409522158,8.524406152469748,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1852766185177742,0.14387167706895454,0.26216291741973663,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.39870396469775216,0.25817431584920314,0.8169367215766581,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,Business Criticality First,6,8.109606108442032,7.946544498551076,8.192981688762636,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,Direct Risk First,6,8.154069537252239,7.947083727249423,8.259880492019509,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,HNDL Risk First,6,8.209642215812169,8.0380180744639,8.307947231218657,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,QARS equal,6,8.23785021503308,8.08069186423282,8.312613922775657,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,QARS finance,6,8.22678511481627,8.065285771269192,8.322465657962937,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,Weighted incoming degree,6,8.068687661913753,7.759402594661726,8.237512333103757,6,0,0
+weight,quantum_vulnerability=0.1,risk_reduction_percent,Random,6,7.943312203229706,7.428424774850013,8.548926222118157,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18301789160091944,0.14302286645156137,0.2562385706993684,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3839981459124056,0.24377199490866985,0.8067768426100335,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,Business Criticality First,6,8.103168727652173,7.940512127132761,8.187173040295946,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,Direct Risk First,6,8.147797164735065,7.94420386363006,8.256574842173102,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,HNDL Risk First,6,8.201119021241931,8.030460058217129,8.303238061249994,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,QARS equal,6,8.226384799732374,8.069265753931843,8.302403245721147,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,QARS finance,6,8.216961984265582,8.055847131243516,8.316342100354976,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.055063578891401,7.743554238320996,8.223428244654862,6,0,0
+weight,quantum_vulnerability=0.1,fixed_default_er_reduction_percent,Random,6,7.91800273081081,7.403189400037664,8.524406152469748,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,Static initial DeltaER/Cost,6,0.2535367316973384,0.22509660847428314,0.27951649987710425,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3484391550273023,0.26308928178597135,0.43245406756376603,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,Business Criticality First,6,8.101777150848271,7.9634792212490275,8.175375839878463,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,Direct Risk First,6,8.187238359273268,8.023028453053854,8.275454446299733,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,HNDL Risk First,6,8.197769783204171,8.051999892449421,8.29293340060451,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,QARS equal,6,8.22026506369011,8.087164319064149,8.295012705000937,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,QARS finance,6,8.212378399293383,8.075605264595573,8.304697977627217,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,Weighted incoming degree,6,8.047414765208234,7.757995226870015,8.20561710373882,6,0,0
+weight,quantum_vulnerability=0.3,risk_reduction_percent,Random,6,7.899591668760536,7.409049680701436,8.49515079091399,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.254531447390064,0.21680269536652652,0.27768124476036604,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.36169149925283506,0.2748287109984471,0.44718237902661073,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,Business Criticality First,6,8.110924247291143,7.969855136617255,8.187173040295946,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,Direct Risk First,6,8.198851475259378,8.029852001145873,8.282488231968692,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,HNDL Risk First,6,8.2088745408809,8.059803067701623,8.303238061249994,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,QARS equal,6,8.234140319371345,8.098608763416337,8.303532326061971,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,QARS finance,6,8.224717503904552,8.08519014072801,8.316342100354976,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.06281909853037,7.77289724780549,8.221208730115247,6,0,0
+weight,quantum_vulnerability=0.3,fixed_default_er_reduction_percent,Random,6,7.925758250449781,7.432532409522158,8.524406152469748,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,Static initial DeltaER/Cost,6,0.24814982081817463,0.20517849306963143,0.2818290698396204,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.33511433171008953,0.2508981084582338,0.4175312322383391,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,Business Criticality First,6,8.087163738539195,7.951446640364548,8.158316648598682,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,Direct Risk First,6,8.287377111909874,8.129561538772288,8.391569402028919,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,HNDL Risk First,6,8.181314306647366,8.038628976832916,8.277425257121012,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,QARS equal,6,8.201193792887013,8.07035658045993,8.281306664947026,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,QARS finance,6,8.194747370908265,8.060541496709735,8.28791760828081,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,Weighted incoming degree,6,8.027395639525588,7.73861893400704,8.185096936743772,6,0,0
+weight,quantum_vulnerability=0.4,risk_reduction_percent,Random,6,7.869648556838917,7.381826522567228,8.461457889601158,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.2507331088495226,0.19401266412329576,0.27768124476036604,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.36065341331851464,0.2748287109984471,0.44718237902661073,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,Business Criticality First,6,8.10988616135682,7.969855136617255,8.187173040295946,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,Direct Risk First,6,8.326126056823492,8.160203126580466,8.423559356326134,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,HNDL Risk First,6,8.20783645494658,8.059803067701623,8.303238061249994,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,QARS equal,6,8.233102233437025,8.098608763416337,8.303532326061971,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,QARS finance,6,8.223679417970233,8.08519014072801,8.316342100354976,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.06178101259605,7.77289724780549,8.221208730115247,6,0,0
+weight,quantum_vulnerability=0.4,fixed_default_er_reduction_percent,Random,6,7.92472016451546,7.432532409522158,8.524406152469748,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,Static initial DeltaER/Cost,6,0.16997312663984912,0.1279946892621986,0.23861930598518732,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.33546538272039683,0.2696746253680562,0.4458600610701797,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,Business Criticality First,6,8.089480808102627,7.950908165795366,8.167827086626154,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,Direct Risk First,6,8.217381307808926,8.051669054225577,8.302023704267071,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,HNDL Risk First,6,8.187757826910365,8.040725591847217,8.283619871101125,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,QARS equal,6,8.213283065606065,8.08031260814376,8.28334008137088,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,QARS finance,6,8.204141459124799,8.067034161903011,8.297428928749998,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,Weighted incoming degree,6,8.039411696131635,7.7514229555551,8.20389731987265,6,0,0
+weight,data_sensitivity=0.1,risk_reduction_percent,Random,6,7.906320368025114,7.419757588223447,8.510737759939923,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18790839318166844,0.1444234659404966,0.2562385706993684,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3371858507946355,0.26954446696009704,0.44718237902661073,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,Business Criticality First,6,8.108059229232921,7.969855136617255,8.187173040295946,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,Direct Risk First,6,8.236074954704202,8.0703669205233,8.32131226807435,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,HNDL Risk First,6,8.20600952282268,8.059803067701623,8.303238061249994,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,QARS equal,6,8.231275301313124,8.098608763416337,8.302403245721147,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,QARS finance,6,8.221852485846332,8.08519014072801,8.316342100354976,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059954080472151,7.77289724780549,8.223428244654862,6,0,0
+weight,data_sensitivity=0.1,fixed_default_er_reduction_percent,Random,6,7.922893232391559,7.432532409522158,8.524406152469748,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,Static initial DeltaER/Cost,6,0.17814080002214835,0.08646545066797628,0.2328506521630178,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.4055284155757966,0.2690765023095203,0.7223639461331963,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,Business Criticality First,6,8.125779239605556,7.988034165657961,8.205560002181615,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,Direct Risk First,6,8.170846000705106,7.992210217923949,8.276279185452784,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,HNDL Risk First,6,8.223420533153519,8.078129398116571,8.322062306082243,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,QARS equal,6,8.248381550763868,8.116103932596339,8.32048359457515,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,QARS finance,6,8.238704433312334,8.102574298990787,8.334442388918148,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,Weighted incoming degree,6,8.079597133045256,7.7935491293338375,8.241996093475858,6,0,0
+weight,data_sensitivity=0.3,risk_reduction_percent,Random,6,7.938658605302622,7.4446903045376365,8.53724681341962,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.16706620450646406,0.07772461432350397,0.22036579817387647,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.40674385568929744,0.26954446696009704,0.7325306123413071,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,Business Criticality First,6,8.108059229232921,7.969855136617255,8.187173040295946,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,Direct Risk First,6,8.152687666315815,7.973546873114554,8.256574842173102,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,HNDL Risk First,6,8.20600952282268,8.059803067701623,8.303238061249994,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,QARS equal,6,8.231275301313124,8.098608763416337,8.302403245721147,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,QARS finance,6,8.221852485846332,8.08519014072801,8.316342100354976,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059954080472151,7.77289724780549,8.223428244654862,6,0,0
+weight,data_sensitivity=0.3,fixed_default_er_reduction_percent,Random,6,7.922893232391559,7.432532409522158,8.524406152469748,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,Static initial DeltaER/Cost,6,0.15422346198969242,0.09503526611588775,0.31486966755991297,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.4722566895807215,0.2682756918170419,0.7137523745777639,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,Business Criticality First,6,8.142961399188245,8.005459254405862,8.22300518251347,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,Direct Risk First,6,8.188445924596026,8.0101005379102,8.29516066446735,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,HNDL Risk First,6,8.240311106941375,8.095718362375246,8.340107327677318,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,QARS equal,6,8.264922686125239,8.132812493556667,8.337598645741014,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,QARS finance,6,8.255017736021749,8.119200572157792,8.351744685611994,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,Weighted incoming degree,6,8.098662316512636,7.813393777238115,8.261448697355512,6,0,0
+weight,data_sensitivity=0.4,risk_reduction_percent,Random,6,7.9539360000253865,7.45624214412232,8.549274121297866,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.1428007287564436,0.07772461432350397,0.29461093764403046,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.47716667206587154,0.26954446696009704,0.7303110978016925,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,Business Criticality First,6,8.107689310142986,7.969855136617255,8.187173040295946,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,Direct Risk First,6,8.15231774722588,7.973546873114554,8.256574842173102,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,HNDL Risk First,6,8.205639603732743,8.059803067701623,8.303238061249994,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,QARS equal,6,8.230905382223188,8.098608763416337,8.302403245721147,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,QARS finance,6,8.221482566756395,8.08519014072801,8.316342100354976,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059584161382213,7.77289724780549,8.221208730115247,6,0,0
+weight,data_sensitivity=0.4,fixed_default_er_reduction_percent,Random,6,7.922523313301624,7.432532409522158,8.524406152469748,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1947183504144195,0.11710163177843569,0.22407203523322927,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.5713468714428561,0.2426117165716839,0.7745758448675684,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,Business Criticality First,6,8.108975201541975,7.976204754703483,8.189510366005685,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,Direct Risk First,6,8.152856091827486,7.987335056263276,8.24033163048945,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,HNDL Risk First,6,8.207982279769665,8.067436041318928,8.319085799710425,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,QARS equal,6,8.228447519592935,8.101068759992838,8.30113074535541,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,QARS finance,6,8.219772968055866,8.088524307073332,8.32818372288235,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,Weighted incoming degree,6,8.061237729679222,7.782991752243425,8.219620128900704,6,0,0
+weight,data_lifetime=0.1,risk_reduction_percent,Random,6,7.923946601568958,7.438568186345835,8.524811040061198,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18600822065442438,0.10758487892301183,0.2197393201188138,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.5967286185338324,0.26954446696009704,0.8067768426100335,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,Business Criticality First,6,8.106651224208663,7.969855136617255,8.187173040295946,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,Direct Risk First,6,8.153476602016333,7.984683557013333,8.230052415399747,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,HNDL Risk First,6,8.204601517798423,8.059803067701623,8.303238061249994,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,QARS equal,6,8.229867296288868,8.098608763416337,8.302403245721147,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,QARS finance,6,8.220444480822076,8.08519014072801,8.316342100354976,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.058546075447893,7.77289724780549,8.221208730115247,6,0,0
+weight,data_lifetime=0.1,fixed_default_er_reduction_percent,Random,6,7.921485227367302,7.432532409522158,8.524406152469748,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1980863264985603,0.13035112431954055,0.24927922158695281,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3382845514674318,0.2824254841964162,0.4076260454850331,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,Business Criticality First,6,8.108381647632662,7.962052505195117,8.187964911382224,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,Direct Risk First,6,8.240569635621341,8.066146286483212,8.321973949994044,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,HNDL Risk First,6,8.205265286338372,8.05070517018858,8.28600831767142,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,QARS equal,6,8.235345752621933,8.09470096515299,8.306809611029193,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,QARS finance,6,8.225173916854521,8.080408090007538,8.303132482216666,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,Weighted incoming degree,6,8.059872949637693,7.761302347681128,8.23313982187339,6,0,0
+weight,data_lifetime=0.3,risk_reduction_percent,Random,6,7.923157988121388,7.425208411046548,8.527135271966687,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.21794692884063385,0.14442346594049305,0.27768124476036604,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.31708763956722397,0.26954446696009704,0.37842881156002584,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,Business Criticality First,6,8.107164089402843,7.969855136617255,8.181802201315485,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,Direct Risk First,6,8.237910848255893,8.07173598412676,8.314551327840238,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,HNDL Risk First,6,8.205114382992603,8.059803067701623,8.303238061249994,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,QARS equal,6,8.230380161483046,8.098608763416337,8.297032406740685,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,QARS finance,6,8.220957346016256,8.08519014072801,8.316342100354976,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059058940642073,7.77289724780549,8.223428244654862,6,0,0
+weight,data_lifetime=0.3,fixed_default_er_reduction_percent,Random,6,7.9219980925614815,7.432532409522158,8.519035313489287,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,Static initial DeltaER/Cost,6,0.21499375907442797,0.18419934852835418,0.23444491315441063,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.2669242846384344,0.09478565802490557,0.4367796399874564,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,Business Criticality First,6,8.108336513422634,7.952794343756909,8.19295387470242,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,Direct Risk First,6,8.2640432303531,8.07096281636966,8.336764995430793,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,HNDL Risk First,6,8.204143528190476,8.040139712517524,8.267393635154114,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,QARS equal,6,8.239053240859281,8.089343168304275,8.3154180347659,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,QARS finance,6,8.228131566402942,8.074175887647419,8.289447241063343,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,Weighted incoming degree,6,8.05938831955618,7.748204168808446,8.241672123525026,6,0,0
+weight,data_lifetime=0.4,risk_reduction_percent,Random,6,7.92313501719343,7.4165939270136825,8.534066456380934,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.26430073925197234,0.25289146982521693,0.287750409238841,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.2376801358937728,0.07529434604252216,0.38267213149327617,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,Business Criticality First,6,8.107164089402843,7.969855136617255,8.181802201315485,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,Direct Risk First,6,8.266199709213318,8.09029955948965,8.341751508145721,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,HNDL Risk First,6,8.205114382992603,8.059803067701623,8.303238061249994,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,QARS equal,6,8.230380161483046,8.098608763416337,8.297032406740685,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,QARS finance,6,8.220957346016256,8.08519014072801,8.316342100354976,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059058940642073,7.77289724780549,8.223428244654862,6,0,0
+weight,data_lifetime=0.4,fixed_default_er_reduction_percent,Random,6,7.9219980925614815,7.432532409522158,8.519035313489287,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,Static initial DeltaER/Cost,6,0.21171539270203374,0.1426376963273981,0.2717797117962668,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3424683751242948,0.25250946874472824,0.4609699749597471,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,Business Criticality First,6,8.09526436386845,7.933436773132921,8.180490035606269,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,Direct Risk First,6,8.210069044672528,8.027760843760827,8.286345390970435,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,HNDL Risk First,6,8.191268156854033,8.021078811030256,8.288506202306735,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,QARS equal,6,8.217507756654017,8.061622594816232,8.29441309782791,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,QARS finance,6,8.207705180235918,8.04757347538367,8.30212437237173,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,Weighted incoming degree,6,8.044200867008529,7.73375031282654,8.21287819294585,6,0,0
+weight,business_criticality=0.1,risk_reduction_percent,Random,6,7.913958931121609,7.401064099394167,8.519358613295525,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.21305642725988547,0.14302286645156137,0.27768124476036604,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3320097314463393,0.24377199490866985,0.44718237902661073,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,Business Criticality First,6,8.103168727652173,7.940512127132761,8.187173040295946,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,Direct Risk First,6,8.219314297394769,8.036438277694852,8.293178622796175,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,HNDL Risk First,6,8.201119021241931,8.030460058217129,8.303238061249994,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,QARS equal,6,8.226384799732374,8.069265753931843,8.302403245721147,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,QARS finance,6,8.216961984265582,8.055847131243516,8.316342100354976,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.055063578891401,7.743554238320996,8.223428244654862,6,0,0
+weight,business_criticality=0.1,fixed_default_er_reduction_percent,Random,6,7.91800273081081,7.403189400037664,8.524406152469748,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1889656544739431,0.146248319066677,0.2575730991076419,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.4005507525853176,0.2684427294243328,0.7204905696832249,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,Business Criticality First,6,8.120347868716374,7.980585274635854,8.193553183142965,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,Direct Risk First,6,8.16689922356108,7.987295019081564,8.270761468487237,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,HNDL Risk First,6,8.220169325274206,8.072760566012551,8.317526406257068,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,QARS equal,6,8.24445245647372,8.10982500762376,8.315127125343743,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,QARS finance,6,8.235411159297515,8.097035225566051,8.33010179046164,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,Weighted incoming degree,6,8.075096266939207,7.786251673691874,8.233493321948462,6,0,0
+weight,business_criticality=0.3,risk_reduction_percent,Random,6,7.9314379829548685,7.438386160909374,8.529122702998285,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18937180992679567,0.1444234659404966,0.2562385706993684,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.4095691234198586,0.27311500439316383,0.7325306123413071,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,Business Criticality First,6,8.111294166381079,7.969855136617255,8.187173040295946,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,Direct Risk First,6,8.155922603463972,7.973546873114554,8.256574842173102,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,HNDL Risk First,6,8.209244459970837,8.059803067701623,8.303238061249994,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,QARS equal,6,8.234510238461281,8.098608763416337,8.303532326061971,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,QARS finance,6,8.22508742299449,8.08519014072801,8.316342100354976,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.063189017620308,7.77289724780549,8.223428244654862,6,0,0
+weight,business_criticality=0.3,fixed_default_er_reduction_percent,Random,6,7.926128169539716,7.432532409522158,8.524406152469748,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1772990160128991,0.1481117965894736,0.20304764650946971,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.5833850899855998,0.26379666132962853,0.7812780744528807,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,Business Criticality First,6,8.12903509395288,7.990943026419666,8.19963818890393,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,Direct Risk First,6,8.207548501437543,8.065867568068477,8.275033971917603,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,HNDL Risk First,6,8.23065435354661,8.085269259428452,8.331383536652693,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,QARS equal,6,8.253945996673906,8.120588990066338,8.32629824459141,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,QARS finance,6,8.245288016291484,8.10842655661892,8.343415943565773,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,Weighted incoming degree,6,8.086535040263625,7.799132168723508,8.243085701077806,6,0,0
+weight,business_criticality=0.4,risk_reduction_percent,Random,6,7.936494745475991,7.443938637137801,8.533516248908937,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18044633415915298,0.1444234659404966,0.20617357294834626,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.6013715607062459,0.27311500439316383,0.8067768426100335,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,Business Criticality First,6,8.111294166381079,7.969855136617255,8.187173040295946,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,Direct Risk First,6,8.188645796800834,8.044007198322767,8.2592506730531,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,HNDL Risk First,6,8.209244459970837,8.059803067701623,8.303238061249994,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,QARS equal,6,8.234510238461281,8.098608763416337,8.303532326061971,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,QARS finance,6,8.22508742299449,8.08519014072801,8.316342100354976,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.063189017620308,7.77289724780549,8.223428244654862,6,0,0
+weight,business_criticality=0.4,fixed_default_er_reduction_percent,Random,6,7.926128169539716,7.432532409522158,8.524406152469748,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,Static initial DeltaER/Cost,6,0.20387790330410085,0.14958796407721486,0.2664401274083872,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3419393244624371,0.26900925837904843,0.4346136364622524,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,Business Criticality First,6,8.123114581591745,7.983057528669758,8.194473972493501,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,Direct Risk First,6,8.219789176353986,8.028657371824076,8.31403653753847,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,HNDL Risk First,6,8.219666833732939,8.072692712045743,8.307461757866935,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,QARS equal,6,8.24536176331968,8.110164724168191,8.312774045902612,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,QARS finance,6,8.23690959885334,8.09829761759536,8.321723696056603,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,Weighted incoming degree,6,8.073133539290653,7.779106739346854,8.23964863757217,6,0,0
+weight,external_exposure=0.1,risk_reduction_percent,Random,6,7.915724710902174,7.418697534974467,8.509419364430808,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.2104684981091903,0.1594794941766775,0.2710035950348644,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3499657618202467,0.27311500439316383,0.44718237902661073,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,Business Criticality First,6,8.111294166381079,7.969855136617255,8.187173040295946,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,Direct Risk First,6,8.209204139930856,8.011668487539367,8.310516456312723,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,HNDL Risk First,6,8.209244459970837,8.059803067701623,8.303238061249994,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,QARS equal,6,8.234510238461281,8.098608763416337,8.303532326061971,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,QARS finance,6,8.22508742299449,8.08519014072801,8.316342100354976,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.063189017620308,7.77289724780549,8.223428244654862,6,0,0
+weight,external_exposure=0.1,fixed_default_er_reduction_percent,Random,6,7.926128169539716,7.432532409522158,8.524406152469748,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1750242688636711,0.05245200164863384,0.2814141569545878,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.45170525129019773,0.24452792046725413,0.803662350950221,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,Business Criticality First,6,8.078164125125193,7.914962427779562,8.166775923702131,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,Direct Risk First,6,8.178158773352104,7.979916676886178,8.264284802337974,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,HNDL Risk First,6,8.177706413345005,8.005319319118545,8.287804559660257,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,QARS equal,6,8.201992291522346,8.045006061300743,8.281483920800815,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,QARS finance,6,8.191637057281069,8.030034649607778,8.299242563263578,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,Weighted incoming degree,6,8.032704288036959,7.726568202522697,8.194271356917525,6,0,0
+weight,external_exposure=0.3,risk_reduction_percent,Random,6,7.91851713734997,7.4082391715499485,8.528614786126342,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18328660322869586,0.0583194829385576,0.27768124476036604,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.45252546252623205,0.2454857015139531,0.8067768426100335,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,Business Criticality First,6,8.102798808562236,7.940512127132761,8.187173040295946,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,Direct Risk First,6,8.202738103259541,8.009121152614174,8.284876667998345,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,HNDL Risk First,6,8.200749102151994,8.030460058217129,8.303238061249994,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,QARS equal,6,8.22601488064244,8.069265753931843,8.302403245721147,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,QARS finance,6,8.216592065175647,8.055847131243516,8.316342100354976,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.054693659801465,7.743554238320996,8.221208730115247,6,0,0
+weight,external_exposure=0.3,fixed_default_er_reduction_percent,Random,6,7.917632811720875,7.403189400037664,8.524406152469748,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,Static initial DeltaER/Cost,6,0.13721610553016936,0.10299667905999144,0.17284710121328217,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3478643360635944,0.17732000230678224,0.7960431677885564,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,Business Criticality First,6,8.006279770715354,7.876005007404476,8.131575017024606,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,Direct Risk First,6,8.087305982809571,7.9161481204219895,8.210088231811541,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,HNDL Risk First,6,8.107637973739687,7.966880439717053,8.196455222696292,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,QARS equal,6,8.130321183391537,7.9981572586466525,8.245319692626154,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,QARS finance,6,8.119073093385607,7.9904116671946355,8.216717418139064,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,Weighted incoming degree,6,7.964340037210004,7.697970385586474,8.150990753488626,6,0,0
+weight,external_exposure=0.4,risk_reduction_percent,Random,6,7.87595051333071,7.4039951309682035,8.520717765963784,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.14642625415505398,0.09519405285818294,0.20490715310580399,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.33132138643909953,0.15341393565681116,0.8067768426100335,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,Business Criticality First,6,8.049762176301469,7.909080877701147,8.187173040295946,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,Direct Risk First,6,8.133306699993902,7.959920959393636,8.268862637059444,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,HNDL Risk First,6,8.147712469891227,7.999028808785515,8.253687495726862,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,QARS equal,6,8.172978248381671,8.037834504500228,8.302403245721147,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,QARS finance,6,8.16355543291488,8.024415881811901,8.27771893096369,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.001657027540697,7.712122988889382,8.18658042122459,6,0,0
+weight,external_exposure=0.4,fixed_default_er_reduction_percent,Random,6,7.864596179460104,7.371758150606049,8.524406152469748,6,0,0
+strength,0.75,risk_reduction_percent,Static initial DeltaER/Cost,6,0.2862204671442597,0.21277116985641875,0.3398779545340016,6,0,0
+strength,0.75,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.24703985548101434,0.21357180338242365,0.29637159797425916,6,0,0
+strength,0.75,risk_reduction_percent,Business Criticality First,6,8.655678433194057,8.589995263841566,8.704901756811761,6,0,0
+strength,0.75,risk_reduction_percent,Direct Risk First,6,8.787969870997076,8.712103665960374,8.835111678085202,6,0,0
+strength,0.75,risk_reduction_percent,HNDL Risk First,6,8.860238658700615,8.792069631066948,8.895913399856383,6,0,0
+strength,0.75,risk_reduction_percent,QARS equal,6,8.780410008887566,8.71815530841505,8.823629000645349,6,0,0
+strength,0.75,risk_reduction_percent,QARS finance,6,8.832189418834846,8.768221580926058,8.86914286042486,6,0,0
+strength,0.75,risk_reduction_percent,Weighted incoming degree,6,8.610027548670095,8.483487465746641,8.65404439598097,6,0,0
+strength,0.75,risk_reduction_percent,Random,6,8.475348709402693,7.979825293205378,9.11489909709975,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.27004762464064075,0.17098465163425125,0.3314872822001913,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.30355000325485576,0.24377199490866985,0.38379965054048704,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,Business Criticality First,6,8.093216783672881,7.940512127132761,8.187173040295946,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,Direct Risk First,6,8.181144011641114,8.000508991661379,8.276651361751728,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,HNDL Risk First,6,8.191167077262639,8.030460058217129,8.261235078180865,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,QARS equal,6,8.216432855753084,8.069265753931843,8.302403245721147,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,QARS finance,6,8.207010040286292,8.055847131243516,8.27771893096369,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,Weighted incoming degree,6,7.939065520867612,7.739678810695645,8.015270975231523,6,0,0
+strength,0.75,fixed_default_er_reduction_percent,Random,6,7.908050786831517,7.403189400037664,8.524406152469748,6,0,0
+strength,0.9,risk_reduction_percent,Static initial DeltaER/Cost,6,0.20983932302196737,0.07779848055569083,0.3181280950653509,6,0,0
+strength,0.9,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.30277539830273675,0.23149722742578582,0.45408591934801024,6,0,0
+strength,0.9,risk_reduction_percent,Business Criticality First,6,8.34095895381928,8.223239428786309,8.41002466980951,6,0,0
+strength,0.9,risk_reduction_percent,Direct Risk First,6,8.450755309755943,8.313466588300468,8.519473847801459,6,0,0
+strength,0.9,risk_reduction_percent,HNDL Risk First,6,8.49038443055935,8.367619593970893,8.569948406593898,6,0,0
+strength,0.9,risk_reduction_percent,QARS equal,6,8.465794816454967,8.352693383959116,8.527597275653651,6,0,0
+strength,0.9,risk_reduction_percent,QARS finance,6,8.484474047641152,8.36842884684882,8.562822312491146,6,0,0
+strength,0.9,risk_reduction_percent,Weighted incoming degree,6,8.253191491413462,7.996992022527405,8.427564469165644,6,0,0
+strength,0.9,risk_reduction_percent,Random,6,8.160173522145604,7.657252299406636,8.781346257672492,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.20297274934835427,0.07508992415182725,0.3099647940028927,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3226577302909123,0.24377199490866985,0.44718237902661073,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,Business Criticality First,6,8.101760722627915,7.940512127132761,8.187173040295946,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,Direct Risk First,6,8.18968795059615,8.000508991661379,8.276651361751728,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,HNDL Risk First,6,8.199711016217675,8.030460058217129,8.303238061249994,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,QARS equal,6,8.224976794708118,8.069265753931843,8.302403245721147,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,QARS finance,6,8.215553979241328,8.055847131243516,8.316342100354976,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,Weighted incoming degree,6,7.951824525345966,7.706837394014434,8.140240125204272,6,0,0
+strength,0.9,fixed_default_er_reduction_percent,Random,6,7.916594725786553,7.403189400037664,8.524406152469748,6,0,0
+strength,1.1,risk_reduction_percent,Static initial DeltaER/Cost,6,0.1672094101907152,0.10401279763261151,0.2517594402855039,6,0,0
+strength,1.1,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.39684242521182433,0.2377790248860716,0.7207501987577771,6,0,0
+strength,1.1,risk_reduction_percent,Business Criticality First,6,7.8645830352888915,7.70312954415018,7.96182186854306,6,0,0
+strength,1.1,risk_reduction_percent,Direct Risk First,6,7.932671006057009,7.734988677239217,8.039831878955304,6,0,0
+strength,1.1,risk_reduction_percent,HNDL Risk First,6,7.925635120478922,7.765502695440045,8.041669192917794,6,0,0
+strength,1.1,risk_reduction_percent,QARS equal,6,7.9845664156789695,7.819106849845472,8.076735014042224,6,0,0
+strength,1.1,risk_reduction_percent,QARS finance,6,7.95949778066782,7.8056004432605155,8.073788085520771,6,0,0
+strength,1.1,risk_reduction_percent,Weighted incoming degree,6,7.789464349999879,7.551063113156134,7.950511390546654,6,0,0
+strength,1.1,risk_reduction_percent,Random,6,7.666918877556152,7.189713742822605,8.25743314382301,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.1784517824783188,0.09596239921150129,0.27768124476036604,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.39910486414348867,0.22426480808621996,0.7325306123413071,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,Business Criticality First,6,8.083976667498968,7.919291233705028,8.187173040295946,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,Direct Risk First,6,8.171903895467205,7.9792880982336465,8.276651361751728,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,HNDL Risk First,6,8.181926961088728,8.009239164789395,8.303238061249994,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,QARS equal,6,8.207192739579172,8.04804486050411,8.302403245721147,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,QARS finance,6,8.197769924112379,8.034626237815782,8.316342100354976,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.069915139205925,7.81514754140652,8.223428244654862,6,0,0
+strength,1.1,fixed_default_er_reduction_percent,Random,6,7.898810670657607,7.3819685066099305,8.524406152469748,6,0,0
+strength,1.25,risk_reduction_percent,Static initial DeltaER/Cost,6,0.14296701548892843,0.08708932098738309,0.22334493029511115,6,0,0
+strength,1.25,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.6419404866585995,0.24579293630672883,0.7794446737911649,6,0,0
+strength,1.25,risk_reduction_percent,Business Criticality First,6,7.635760059021006,7.465198149774049,7.715854061899657,6,0,0
+strength,1.25,risk_reduction_percent,Direct Risk First,6,7.684219920349854,7.454015681904325,7.793987500087294,6,0,0
+strength,1.25,risk_reduction_percent,HNDL Risk First,6,7.679480757601369,7.5097275176024105,7.775005148862929,6,0,0
+strength,1.25,risk_reduction_percent,QARS equal,6,7.752178755469113,7.585018206036689,7.840356996945708,6,0,0
+strength,1.25,risk_reduction_percent,QARS finance,6,7.7153550384897045,7.550891268485673,7.812833208673426,6,0,0
+strength,1.25,risk_reduction_percent,Weighted incoming degree,6,7.530020530097321,7.286014484995116,7.699274128123136,6,0,0
+strength,1.25,risk_reduction_percent,Random,6,7.420417737693597,6.960509046571047,7.961755088669863,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18494771931506135,0.12225000237612527,0.2562385706993684,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.6623283563185298,0.22426480808621996,0.8014060036295723,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,Business Criticality First,6,8.098736772250804,7.919291233705028,8.181802201315485,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,Direct Risk First,6,8.186664000219041,7.9792880982336465,8.271280522771267,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,HNDL Risk First,6,8.196687065840566,8.009239164789395,8.303238061249994,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,QARS equal,6,8.221952844331009,8.04804486050411,8.297032406740685,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,QARS finance,6,8.212530028864217,8.034626237815782,8.316342100354976,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.094911310016409,7.81514754140652,8.274179636351814,6,0,0
+strength,1.25,fixed_default_er_reduction_percent,Random,6,7.913570775409444,7.3819685066099305,8.519035313489287,6,0,0
+depth,2,risk_reduction_percent,Static initial DeltaER/Cost,6,0.0820152307060719,0.004217120181966294,0.18020127213012138,6,0,0
+depth,2,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.2715589132873995,0.16054392305097664,0.34378248850163473,6,0,0
+depth,2,risk_reduction_percent,Business Criticality First,6,7.923540761526032,7.782062521286102,8.02458574751014,6,0,0
+depth,2,risk_reduction_percent,Direct Risk First,6,8.112662567309789,7.976758274013006,8.22686768336718,6,0,0
+depth,2,risk_reduction_percent,HNDL Risk First,6,8.148638251285812,8.00370852848483,8.25893548801178,6,0,0
+depth,2,risk_reduction_percent,QARS equal,6,8.068337124733901,7.9318839793228175,8.177476901934558,6,0,0
+depth,2,risk_reduction_percent,QARS finance,6,8.154254871697788,8.015754501241204,8.265986492926944,6,0,0
+depth,2,risk_reduction_percent,Weighted incoming degree,6,7.981543027024299,7.661322969530671,8.123874291166729,6,0,0
+depth,2,risk_reduction_percent,Random,6,7.819463758321279,7.323011851854508,8.430396513325054,6,0,0
+depth,2,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.07632634627364639,0.008849722815101657,0.1853328051115195,6,0,0
+depth,2,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.2594498508612387,0.14079815380406657,0.3390802452411741,6,0,0
+depth,2,fixed_default_er_reduction_percent,Business Criticality First,6,8.008968216667094,7.837538286028158,8.124944722521196,6,0,0
+depth,2,fixed_default_er_reduction_percent,Direct Risk First,6,8.096895444635328,7.897535150556776,8.229434396892321,6,0,0
+depth,2,fixed_default_er_reduction_percent,HNDL Risk First,6,8.106918510256852,7.927486217112526,8.266618004709148,6,0,0
+depth,2,fixed_default_er_reduction_percent,QARS equal,6,8.132184288747297,7.96629191282724,8.252318074356818,6,0,0
+depth,2,fixed_default_er_reduction_percent,QARS finance,6,8.122761473280505,7.952873290138913,8.27972204381413,6,0,0
+depth,2,fixed_default_er_reduction_percent,Weighted incoming degree,6,7.960863067906321,7.640580397216393,8.122473574007337,6,0,0
+depth,2,fixed_default_er_reduction_percent,Random,6,7.823802219825732,7.30021555893306,8.412106538883336,6,0,0
+depth,4,risk_reduction_percent,Static initial DeltaER/Cost,6,0.18809704989510756,0.14434009291127303,0.25616564273599707,6,0,0
+depth,4,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3461994866600951,0.26942406548469044,0.4469487689134457,6,0,0
+depth,4,risk_reduction_percent,Business Criticality First,6,8.104267824222909,7.968694943196727,8.182672905417268,6,0,0
+depth,4,risk_reduction_percent,Direct Risk First,6,8.191698016192268,8.028425360337557,8.27154867730262,6,0,0
+depth,4,risk_reduction_percent,HNDL Risk First,6,8.201897716801211,8.058628636860767,8.296928007239952,6,0,0
+depth,4,risk_reduction_percent,QARS equal,6,8.227320476090751,8.097049998644192,8.297748861936713,6,0,0
+depth,4,risk_reduction_percent,QARS finance,6,8.217826231842247,8.083633499924371,8.310370846108626,6,0,0
+depth,4,risk_reduction_percent,Weighted incoming degree,6,8.055629914919104,7.771235586839872,8.221668384221969,6,0,0
+depth,4,risk_reduction_percent,Random,6,7.919255806695971,7.431378514437311,8.518673596367545,6,0,0
+depth,4,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18790839318166844,0.1444234659404966,0.2562385706993684,6,0,0
+depth,4,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.34632115525449336,0.26954446696009704,0.44718237902661073,6,0,0
+depth,4,fixed_default_er_reduction_percent,Business Criticality First,6,8.108059229232921,7.969855136617255,8.187173040295946,6,0,0
+depth,4,fixed_default_er_reduction_percent,Direct Risk First,6,8.195986457201155,8.029852001145873,8.276651361751728,6,0,0
+depth,4,fixed_default_er_reduction_percent,HNDL Risk First,6,8.20600952282268,8.059803067701623,8.303238061249994,6,0,0
+depth,4,fixed_default_er_reduction_percent,QARS equal,6,8.231275301313124,8.098608763416337,8.302403245721147,6,0,0
+depth,4,fixed_default_er_reduction_percent,QARS finance,6,8.221852485846332,8.08519014072801,8.316342100354976,6,0,0
+depth,4,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059954080472151,7.77289724780549,8.223428244654862,6,0,0
+depth,4,fixed_default_er_reduction_percent,Random,6,7.922893232391559,7.432532409522158,8.524406152469748,6,0,0
+depth,8,risk_reduction_percent,Static initial DeltaER/Cost,6,0.18790948061787324,0.1444234659404966,0.25624338512766265,6,0,0
+depth,8,risk_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.3463227732145168,0.26954446696009704,0.44718237902661073,6,0,0
+depth,8,risk_reduction_percent,Business Criticality First,6,8.108097951499174,7.969934212350787,8.187173040295946,6,0,0
+depth,8,risk_reduction_percent,Direct Risk First,6,8.196025550955337,8.029931672159494,8.276651361751728,6,0,0
+depth,8,risk_reduction_percent,HNDL Risk First,6,8.2060633608175,8.059883035885333,8.303238061249994,6,0,0
+depth,8,risk_reduction_percent,QARS equal,6,8.231314595302264,8.098689116624449,8.302403245721147,6,0,0
+depth,8,risk_reduction_percent,QARS finance,6,8.221899868069974,8.085270360798534,8.316342100354976,6,0,0
+depth,8,risk_reduction_percent,Weighted incoming degree,6,8.060010525171613,7.772974369351742,8.22368979130538,6,0,0
+depth,8,risk_reduction_percent,Random,6,7.922932057090258,7.432593115456687,8.524406152469748,6,0,0
+depth,8,fixed_default_er_reduction_percent,Static initial DeltaER/Cost,6,0.18790839318166844,0.1444234659404966,0.2562385706993684,6,0,0
+depth,8,fixed_default_er_reduction_percent,Dynamic DeltaER only (no cost normalization),6,0.34632115525449336,0.26954446696009704,0.44718237902661073,6,0,0
+depth,8,fixed_default_er_reduction_percent,Business Criticality First,6,8.108059229232921,7.969855136617255,8.187173040295946,6,0,0
+depth,8,fixed_default_er_reduction_percent,Direct Risk First,6,8.195986457201155,8.029852001145873,8.276651361751728,6,0,0
+depth,8,fixed_default_er_reduction_percent,HNDL Risk First,6,8.20600952282268,8.059803067701623,8.303238061249994,6,0,0
+depth,8,fixed_default_er_reduction_percent,QARS equal,6,8.231275301313124,8.098608763416337,8.302403245721147,6,0,0
+depth,8,fixed_default_er_reduction_percent,QARS finance,6,8.221852485846332,8.08519014072801,8.316342100354976,6,0,0
+depth,8,fixed_default_er_reduction_percent,Weighted incoming degree,6,8.059954080472151,7.77289724780549,8.223428244654862,6,0,0
+depth,8,fixed_default_er_reduction_percent,Random,6,7.922893232391559,7.432532409522158,8.524406152469748,6,0,0

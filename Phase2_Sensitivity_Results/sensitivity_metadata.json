@@ -1,0 +1,40 @@
+{
+  "networks": [
+    "original",
+    "dependencies_seed_202601",
+    "dependencies_seed_202602",
+    "dependencies_seed_202603",
+    "dependencies_seed_202604",
+    "dependencies_seed_202605"
+  ],
+  "budget": 7.5,
+  "conditions": 23,
+  "strategies": [
+    "Proposed Dynamic DeltaER/Cost",
+    "Static initial DeltaER/Cost",
+    "Dynamic DeltaER only (no cost normalization)",
+    "Business Criticality First",
+    "Direct Risk First",
+    "HNDL Risk First",
+    "QARS equal",
+    "QARS finance",
+    "Weighted incoming degree",
+    "Random"
+  ],
+  "source_sha256": {
+    "banking_dependencies.csv": "d2bbb8483cf0ce90f7e503d6ca3448240b7f3d803d88f8a036d0b68dcd6ae604",
+    "banking_services.csv": "2d3f79a7e8680b36629bea3d5f85a6a34c566ed5537d995d0e90988e69c734a2",
+    "banking_assets.csv": "8bf949af4ae1a704a2e4dcac17c35c59aec273033eb37a1e4871e4ac74cb0af7",
+    "dependencies_seed_202601.csv": "962ab090f131cd8e2c3dbc34c8227dc87309179e5cd9839754f91ecb2919ec67",
+    "dependencies_seed_202602.csv": "5be6b3dc767d12a13012a6c8e2446d41fbe2b0b252ff57fa41e3045e4eae259c",
+    "dependencies_seed_202603.csv": "75ea36f855de8ccb304868f979473e29945e0798ad737e0f5d00c143f5d7e13b",
+    "dependencies_seed_202604.csv": "471b28b3f79488652af30cf191e2deb8b1ec82f476347455d829209b0ec0aec8",
+    "dependencies_seed_202605.csv": "639291f70d5a386d2d2f1b9e11117dc7d9b8aa704c36a9a1c2094afc03583c36"
+  },
+  "python": "3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "method": "One factor at a time: weights sum to one; non-Uses edge strengths multiplied and clipped to [0,1]; path bound changed only in memory. Original and first archived variants, not independent banking populations. Default equal weights, multiplier 1, depth 6. Fixed-default metric evaluates each selected set under the same network default objective; Jaccard compares selected sets with same strategy default.",
+  "caveat": "Within-condition ER changes represent different risk constructs across parameter settings; fixed-default metric supplies a common reference. Descriptive scenario statistics only; no interaction effects or real-world calibration claimed."
+}

@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "machine": "arm64",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "measured_runs_per_dataset": 30,
+  "warmup_runs_excluded": 3,
+  "benchmark_scope": "CSV loading excluded; fresh ExactRiskModel construction and first candidate_impacts call; original datasets and evaluator unchanged; sequential repetitions in one process.",
+  "notes": "Measures initial ranking, not complete migration or transaction latency. Hardware model, RAM and power/load conditions should be documented separately."
+}

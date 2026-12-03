@@ -1,0 +1,19 @@
+{
+  "scenarios": 30,
+  "start_seed": 202601,
+  "budget": 7.5,
+  "swaps_per_edge": 10,
+  "python": "3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "source_files": {
+    "banking_dependencies.csv": "d2bbb8483cf0ce90f7e503d6ca3448240b7f3d803d88f8a036d0b68dcd6ae604",
+    "banking_services.csv": "2d3f79a7e8680b36629bea3d5f85a6a34c566ed5537d995d0e90988e69c734a2",
+    "banking_assets.csv": "8bf949af4ae1a704a2e4dcac17c35c59aec273033eb37a1e4871e4ac74cb0af7"
+  },
+  "method": "Independent RNG streams applied to same fixed inventory and service assignments. Degree-preserving directed target swaps grouped by edge type, tiers and same-service relationship; same-service swaps constrained to same service. Uses edges fixed; all asset fields fixed. Max-strength duplicate consolidation. No original dataset modified.",
+  "caveat": "Conditional topology robustness, not independent banking populations. Empirical quantiles summarize variation; no claim of statistical significance or population confidence intervals. Secondary path mass is still synthetic.",
+  "random_baseline": "One reproducible random affordable sequence per topology; random-order variation is included.",
+  "elapsed_seconds": 63.85134129202925
+}
