@@ -110,3 +110,29 @@ Cite the manuscript title and authors above; add the final DOI after publication
 - Original source code: MIT License.
 - Original synthetic datasets and experimental outputs: CC BY 4.0.
 - Third-party materials: Their respective original licenses.
+## Additional Statistical Analyses (v1.1.0)
+
+The revised research manuscript includes additional statistical evaluations to strengthen the experimental analysis.
+
+### Additional experiments
+
+- Fixed-denominator topology ablation.
+- Random-baseline evaluation with 3,000 draws across 30 topology variants.
+- Paired bootstrap confidence interval using 100,000 resamples.
+
+### Reproduction commands
+
+```bash
+python3 additional_analyses_v3.py
+python3 paired_bootstrap.py
+```
+
+### Supporting files
+
+- `additional_analyses_v3.py`
+- `fixed_denominator_ablation.csv`
+- `random_baseline_draws.csv`
+- `paired_bootstrap.py`
+- `bootstrap_summary.json`
+
+The original datasets, risk model, migration methodology and primary experimental results remain unchanged from v1.0.0.
