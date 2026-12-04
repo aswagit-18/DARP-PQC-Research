@@ -105,3 +105,8 @@ The historical generator for the 2,100-asset dataset is unavailable; the origina
 ## Citation and licensing
 
 Cite the manuscript title and authors above; add the final DOI after publication. Confirm ownership, release permissions and the intended code/data license with all authors before public distribution. No license has been assigned in this cleanup.
+## Licensing
+
+- Original source code: MIT License.
+- Original synthetic datasets and experimental outputs: CC BY 4.0.
+- Third-party materials: Their respective original licenses.
